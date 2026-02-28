@@ -1,0 +1,723 @@
+﻿[
+    {
+        "name":  "auth.register.admin",
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.login.admin",
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.register.listener",
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.login.listener",
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.register.music",
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.login.music",
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.register.pod",
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.login.pod",
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "admin.status",
+        "method":  "PATCH",
+        "path":  "/api/v1/admin/users/105/status",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "admin.role",
+        "method":  "PATCH",
+        "path":  "/api/v1/admin/users/105/role",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "profile.get",
+        "method":  "GET",
+        "path":  "/api/v1/profile/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "profile.update",
+        "method":  "PUT",
+        "path":  "/api/v1/profile/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.create.music",
+        "method":  "POST",
+        "path":  "/api/v1/artists",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.create.pod",
+        "method":  "POST",
+        "path":  "/api/v1/artists",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.get",
+        "method":  "GET",
+        "path":  "/api/v1/artists/34",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.update",
+        "method":  "PUT",
+        "path":  "/api/v1/artists/34",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.verify",
+        "method":  "PATCH",
+        "path":  "/api/v1/artists/34/verify",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.summary",
+        "method":  "GET",
+        "path":  "/api/v1/artists/34/summary",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.link.create",
+        "method":  "POST",
+        "path":  "/api/v1/artists/34/social-links",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.link.list",
+        "method":  "GET",
+        "path":  "/api/v1/artists/34/social-links",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.link.update",
+        "method":  "PUT",
+        "path":  "/api/v1/artists/34/social-links/14",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "genre.create",
+        "method":  "POST",
+        "path":  "/api/v1/genres",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "genre.getAll",
+        "method":  "GET",
+        "path":  "/api/v1/genres",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "genre.getById",
+        "method":  "GET",
+        "path":  "/api/v1/genres/10",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "genre.update",
+        "method":  "PUT",
+        "path":  "/api/v1/genres/10",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "file.image.upload",
+        "method":  "POST",
+        "path":  "/api/v1/files/images",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "file.image.get",
+        "method":  "GET",
+        "path":  "/api/v1/files/images/0f41f73d-6f86-4a45-a96d-8dfe0770cddb.jpg",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "album.create",
+        "method":  "POST",
+        "path":  "/api/v1/albums",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "album.get",
+        "method":  "GET",
+        "path":  "/api/v1/albums/19",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "album.update",
+        "method":  "PUT",
+        "path":  "/api/v1/albums/19",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "song.create",
+        "method":  "POST",
+        "path":  "/api/v1/songs",
+        "status":  201,
+        "note":  ""
+    },
+    {
+        "name":  "song.get",
+        "method":  "GET",
+        "path":  "/api/v1/songs/5",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "song.update",
+        "method":  "PUT",
+        "path":  "/api/v1/songs/5",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "song.visibility",
+        "method":  "PATCH",
+        "path":  "/api/v1/songs/5/visibility",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "song.replaceAudio",
+        "method":  "PUT",
+        "path":  "/api/v1/songs/5/audio",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "song.genre.assign",
+        "method":  "POST",
+        "path":  "/api/v1/songs/5/genres",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "song.genre.replace",
+        "method":  "PUT",
+        "path":  "/api/v1/songs/5/genres",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.songs",
+        "method":  "GET",
+        "path":  "/api/v1/artists/34/songs",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "podcast.cat.create",
+        "method":  "POST",
+        "path":  "/api/v1/podcast-categories",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "podcast.cat.list",
+        "method":  "GET",
+        "path":  "/api/v1/podcast-categories",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "podcast.create",
+        "method":  "POST",
+        "path":  "/api/v1/podcasts",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "podcast.get",
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/5",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "podcast.update",
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/5",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "episode.create",
+        "method":  "POST",
+        "path":  "/api/v1/podcasts/5/episodes",
+        "status":  201,
+        "note":  ""
+    },
+    {
+        "name":  "episode.list",
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/5/episodes",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "episode.get",
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/5/episodes/4",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "episode.update",
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/5/episodes/4",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "episode.replaceAudio",
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/5/episodes/4/audio",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "file.song.get",
+        "method":  "GET",
+        "path":  "/api/v1/files/songs/6fd6a442-f4d1-4659-a5f0-06a22b3b614f.mp3",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "file.podcast.get",
+        "method":  "GET",
+        "path":  "/api/v1/files/podcasts/2b73dc8c-46ec-42d9-87c6-0b4a3415cae6.mp3",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "browse.new",
+        "method":  "GET",
+        "path":  "/api/v1/browse/new-releases",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "browse.topArtists",
+        "method":  "GET",
+        "path":  "/api/v1/browse/top-artists",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "browse.popPod",
+        "method":  "GET",
+        "path":  "/api/v1/browse/popular-podcasts",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "browse.genreSongs",
+        "method":  "GET",
+        "path":  "/api/v1/browse/genres/10/songs",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "discover.weekly",
+        "method":  "GET",
+        "path":  "/api/v1/discover/weekly/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "discover.feed",
+        "method":  "GET",
+        "path":  "/api/v1/discover/feed/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "search.all",
+        "method":  "GET",
+        "path":  "/api/v1/search",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "search.playlists",
+        "method":  "GET",
+        "path":  "/api/v1/search/playlists",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.create",
+        "method":  "POST",
+        "path":  "/api/v1/playlists",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.get",
+        "method":  "GET",
+        "path":  "/api/v1/playlists/10",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.update",
+        "method":  "PUT",
+        "path":  "/api/v1/playlists/10",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.addSong",
+        "method":  "POST",
+        "path":  "/api/v1/playlists/10/songs",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.reorder",
+        "method":  "PUT",
+        "path":  "/api/v1/playlists/10/songs/reorder",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.get",
+        "method":  "GET",
+        "path":  "/api/v1/playlists/10",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.public",
+        "method":  "GET",
+        "path":  "/api/v1/playlists/public",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "playlist.follow",
+        "method":  "POST",
+        "path":  "/api/v1/playlists/10/follow",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "like.song",
+        "method":  "POST",
+        "path":  "/api/v1/likes",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "likes.get",
+        "method":  "GET",
+        "path":  "/api/v1/likes/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "queue.add.song",
+        "method":  "POST",
+        "path":  "/api/v1/queue",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "queue.add.ep",
+        "method":  "POST",
+        "path":  "/api/v1/queue",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "queue.get",
+        "method":  "GET",
+        "path":  "/api/v1/queue/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "queue.next",
+        "method":  "GET",
+        "path":  "/api/v1/queue/105/next",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "queue.previous",
+        "method":  "GET",
+        "path":  "/api/v1/queue/105/previous",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "history.track.song",
+        "method":  "POST",
+        "path":  "/api/v1/play-history/track",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "history.track.ep",
+        "method":  "POST",
+        "path":  "/api/v1/play-history/track",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "history.get",
+        "method":  "GET",
+        "path":  "/api/v1/play-history/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "history.recent",
+        "method":  "GET",
+        "path":  "/api/v1/recently-played/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "analytics.trending",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/trending",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "analytics.topArtists",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/top-artists",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "analytics.topContent",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/top-content",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "analytics.userStats",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/user-stats/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "analytics.dashboard",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/dashboard-metrics",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.analytics.dashboard",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/34/dashboard",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.analytics.songplays",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/34/songs/5/plays",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.analytics.popularity",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/34/songs/popularity",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.analytics.favorites",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/34/favorites/users",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.analytics.trends",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/34/trends",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.analytics.listeners",
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/34/top-listeners",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "recommend.similar",
+        "method":  "GET",
+        "path":  "/api/v1/recommendations/similar/5",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "recommend.forYou",
+        "method":  "GET",
+        "path":  "/api/v1/recommendations/for-you/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "userstats.get",
+        "method":  "GET",
+        "path":  "/api/v1/user-statistics/105",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "userstats.refresh",
+        "method":  "POST",
+        "path":  "/api/v1/user-statistics/105/refresh",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "audit.internal.key",
+        "method":  "POST",
+        "path":  "/api/v1/audit-logs/internal",
+        "status":  403,
+        "note":  ""
+    },
+    {
+        "name":  "audit.query",
+        "method":  "GET",
+        "path":  "/api/v1/audit-logs",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.albums.list",
+        "method":  "GET",
+        "path":  "/api/v1/artists/34/albums",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "artist.podcasts.list",
+        "method":  "GET",
+        "path":  "/api/v1/artists/35/podcasts",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "podcast.recommended",
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/recommended",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.register.authflow",
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.login.authflow",
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.refresh",
+        "method":  "POST",
+        "path":  "/api/v1/auth/refresh",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.logout",
+        "method":  "POST",
+        "path":  "/api/v1/auth/logout",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.forgot",
+        "method":  "POST",
+        "path":  "/api/v1/auth/forgot-password",
+        "status":  200,
+        "note":  ""
+    },
+    {
+        "name":  "auth.change",
+        "method":  "POST",
+        "path":  "/api/v1/auth/change-password",
+        "status":  200,
+        "note":  ""
+    }
+]

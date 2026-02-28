@@ -1,0 +1,41 @@
+package com.revplay.role5.entity;
+
+import jakarta.persistence.*;
+import lombok.*;
+import org.hibernate.annotations.CreationTimestamp;
+
+import java.time.LocalDateTime;
+
+/**
+ * Represents a user following a playlist.
+ * A user cannot follow the same playlist twice.
+ */
+@Entity
+@Table(
+    name = "playlist_follows",
+    uniqueConstraints = @UniqueConstraint(
+        name = "uk_playlist_follower",
+        columnNames = {"playlist_id", "follower_user_id"}
+    )
+)
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class PlaylistFollow {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(name = "playlist_id", nullable = false)
+    private Long playlistId;
+
+    @Column(name = "follower_user_id", nullable = false)
+    private Long followerUserId;
+
+    @CreationTimestamp
+    @Column(name = "followed_at", updatable = false)
+    private LocalDateTime followedAt;
+}

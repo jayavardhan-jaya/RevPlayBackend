@@ -1,0 +1,625 @@
+﻿[
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/albums/{albumId}",
+        "operationId":  "update_6",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"title\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:24:38.7597447\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/artists/{artistId}",
+        "operationId":  "update_4",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"artistType\",\"reason\":\"must not be null\"},{\"field\":\"displayName\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/artists/{artistId}/social-links/{linkId}",
+        "operationId":  "update_5",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"platform\",\"reason\":\"must not be null\"},{\"field\":\"url\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:2"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/forgot-password",
+        "operationId":  "forgotPassword",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"email\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:24:40.241693\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "operationId":  "login",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"password\",\"reason\":\"must not be blank\"},{\"field\":\"usernameOrEmail\",\"reason\":\"must not be blank\"}],\"timestamp\":\"20"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/refresh",
+        "operationId":  "refresh_1",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"refreshToken\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:24:40.2136928\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "operationId":  "register",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"email\",\"reason\":\"must not be blank\"},{\"field\":\"password\",\"reason\":\"must not be blank\"},{\"field\":\"username\",\"reaso"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/reset-password",
+        "operationId":  "resetPassword",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"newPassword\",\"reason\":\"must not be blank\"},{\"field\":\"token\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-2"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/genres",
+        "operationId":  "create_4",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"name\",\"reason\":\"name is required\"}],\"timestamp\":\"2026-02-26T18:24:40.0752023\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/genres/{genreId}",
+        "operationId":  "update_3",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"name\",\"reason\":\"name is required\"}],\"timestamp\":\"2026-02-26T18:24:37.5771678\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/likes",
+        "operationId":  "likeContent",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"likeableType\",\"reason\":\"Likeable type is required\"},{\"field\":\"likeableId\",\"reason\":\"Likeable ID is required\"}],\"t"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/play-history/track",
+        "operationId":  "trackPlay",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"userId\",\"reason\":\"must not be null\"}],\"timestamp\":\"2026-02-26T18:24:39.9650583\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/playlists",
+        "operationId":  "createPlaylist",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"name\",\"reason\":\"Playlist name is required\"}],\"timestamp\":\"2026-02-26T18:24:39.9208296\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/playlists/{playlistId}/songs",
+        "operationId":  "addSong_1",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"songId\",\"reason\":\"Song ID is required\"}],\"timestamp\":\"2026-02-26T18:24:39.9338266\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/playlists/{playlistId}/songs/reorder",
+        "operationId":  "reorderSongs",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"songs\",\"reason\":\"Song positions list must not be empty\"}],\"timestamp\":\"2026-02-26T18:24:37.5291707\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/podcast-categories",
+        "operationId":  "create_3",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"name\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:24:39.9068326\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/podcasts",
+        "operationId":  "create_1",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"title\",\"reason\":\"must not be blank\"},{\"field\":\"categoryId\",\"reason\":\"must not be null\"}],\"timestamp\":\"2026-02-26T"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/{podcastId}",
+        "operationId":  "update_1",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"title\",\"reason\":\"must not be blank\"},{\"field\":\"categoryId\",\"reason\":\"must not be null\"}],\"timestamp\":\"2026-02-26T"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}",
+        "operationId":  "update_2",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"durationSeconds\",\"reason\":\"must not be null\"},{\"field\":\"title\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-0"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/profile/{userId}",
+        "operationId":  "updateProfile",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"fullName\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:24:36.9781528\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/queue",
+        "operationId":  "addToQueue",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"userId\",\"reason\":\"must not be null\"}],\"timestamp\":\"2026-02-26T18:24:39.6775645\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/queue/reorder",
+        "operationId":  "reorderQueue",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"queueIdsInOrder\",\"reason\":\"must not be empty\"},{\"field\":\"userId\",\"reason\":\"must not be null\"}],\"timestamp\":\"2026-"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/songs/{songId}",
+        "operationId":  "update",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"durationSeconds\",\"reason\":\"must not be null\"},{\"field\":\"title\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-0"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/songs/{songId}/genres",
+        "operationId":  "assign",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"genreIds\",\"reason\":\"must not be null\"},{\"field\":\"genreIds\",\"reason\":\"must not be empty\"}],\"timestamp\":\"2026-02-26"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/songs/{songId}/genres",
+        "operationId":  "replace",
+        "status":  400,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"genreIds\",\"reason\":\"must not be null\"},{\"field\":\"genreIds\",\"reason\":\"must not be empty\"}],\"timestamp\":\"2026-02-26"
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/admin/users/{userId}/role",
+        "operationId":  "updateRole",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/admin/users/{userId}/status",
+        "operationId":  "updateStatus",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/albums",
+        "operationId":  "create_7",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/dashboard",
+        "operationId":  "dashboard",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/favorites/users",
+        "operationId":  "favoritedUsers",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/songs/{songId}/plays",
+        "operationId":  "songPlayCount",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/songs/popularity",
+        "operationId":  "songPopularity",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/top-listeners",
+        "operationId":  "topListeners",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/trends",
+        "operationId":  "trends",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/dashboard-metrics",
+        "operationId":  "dashboardMetrics",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/top-artists",
+        "operationId":  "topArtists_1",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/top-content",
+        "operationId":  "topContent",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/trending",
+        "operationId":  "trending",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/user-stats/{userId}",
+        "operationId":  "userStats",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/artists",
+        "operationId":  "create_5",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/albums",
+        "operationId":  "listByArtist_2",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/podcasts",
+        "operationId":  "listByArtist_1",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/social-links",
+        "operationId":  "list_2",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/artists/{artistId}/social-links",
+        "operationId":  "create_6",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/songs",
+        "operationId":  "listByArtist",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/summary",
+        "operationId":  "summary",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/artists/{artistId}/verify",
+        "operationId":  "verify",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/audit-logs",
+        "operationId":  "queryAuditLogs",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/audit-logs/internal",
+        "operationId":  "recordAuditLog",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/change-password",
+        "operationId":  "changePassword",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/files/images/{fileName}",
+        "operationId":  "getImage",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/files/podcasts/{fileName}",
+        "operationId":  "getPodcast",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/files/songs/{fileName}",
+        "operationId":  "getSong",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/likes/{likeId}",
+        "operationId":  "unlikeContent",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/likes/{userId}",
+        "operationId":  "getUserLikes",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/playlists/{playlistId}/songs/{songId}",
+        "operationId":  "removeSong",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/playlists/{playlistId}/unfollow",
+        "operationId":  "unfollowPlaylist",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/playlists/public",
+        "operationId":  "getPublicPlaylists",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/recommended",
+        "operationId":  "listRecommended",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/queue/{queueId}",
+        "operationId":  "removeFromQueue",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/queue/{userId}",
+        "operationId":  "getQueue",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/queue/{userId}/next",
+        "operationId":  "next",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/queue/{userId}/previous",
+        "operationId":  "previous",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/recommendations/for-you/{userId}",
+        "operationId":  "forYou",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/recommendations/similar/{songId}",
+        "operationId":  "similarSongs",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/search/playlists",
+        "operationId":  "searchPlaylists",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/songs/{songId}/visibility",
+        "operationId":  "updateVisibility",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/user-statistics/{userId}",
+        "operationId":  "getByUserId",
+        "status":  403,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/albums/{albumId}",
+        "operationId":  "delete_5",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Album not found\",\"timestamp\":\"2026-02-26T18:24:38.7738633\"}"
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/albums/{albumId}",
+        "operationId":  "get_4",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Album not found\",\"timestamp\":\"2026-02-26T18:24:38.7497408\"}"
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/albums/{albumId}/songs/{songId}",
+        "operationId":  "removeSong_1",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Album not found\",\"timestamp\":\"2026-02-26T18:24:38.8007227\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/albums/{albumId}/songs/{songId}",
+        "operationId":  "addSong",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Album not found\",\"timestamp\":\"2026-02-26T18:24:38.7877219\"}"
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}",
+        "operationId":  "get_3",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Artist not found\",\"timestamp\":\"2026-02-26T18:24:38.6868299\"}"
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/artists/{artistId}/social-links/{linkId}",
+        "operationId":  "delete_4",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Artist not found\",\"timestamp\":\"2026-02-26T18:24:38.732742\"}"
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/playlists/{playlistId}",
+        "operationId":  "getPlaylist",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Playlist not found: 1\",\"timestamp\":\"2026-02-26T18:24:37.3187045\"}"
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/podcasts/{podcastId}",
+        "operationId":  "delete_1",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Podcast not found\",\"timestamp\":\"2026-02-26T18:24:37.0331522\"}"
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/{podcastId}",
+        "operationId":  "get_1",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Podcast not found\",\"timestamp\":\"2026-02-26T18:24:36.9985177\"}"
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}",
+        "operationId":  "delete_2",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Episode not found\",\"timestamp\":\"2026-02-26T18:24:37.1042309\"}"
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}",
+        "operationId":  "get_2",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Episode not found\",\"timestamp\":\"2026-02-26T18:24:37.0471483\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}/audio",
+        "operationId":  "replaceAudio_1",
+        "status":  404,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/songs/{songId}",
+        "operationId":  "delete",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Song not found\",\"timestamp\":\"2026-02-26T18:24:36.7246075\"}"
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/songs/{songId}",
+        "operationId":  "get",
+        "status":  404,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Song not found\",\"timestamp\":\"2026-02-26T18:24:36.6123572\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/songs/{songId}/audio",
+        "operationId":  "replaceAudio",
+        "status":  404,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/play-history/{userId}",
+        "operationId":  "clearHistory",
+        "status":  500,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Unexpected error\",\"timestamp\":\"2026-02-26T18:24:40.44566\"}"
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/playlists/{playlistId}",
+        "operationId":  "deletePlaylist",
+        "status":  500,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Unexpected error\",\"timestamp\":\"2026-02-26T18:24:37.4781769\"}"
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/playlists/{playlistId}",
+        "operationId":  "updatePlaylist",
+        "status":  500,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Unexpected error\",\"timestamp\":\"2026-02-26T18:24:37.4320116\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/playlists/{playlistId}/follow",
+        "operationId":  "followPlaylist",
+        "status":  500,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Unexpected error\",\"timestamp\":\"2026-02-26T18:24:39.9468266\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes",
+        "operationId":  "create_2",
+        "status":  500,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/songs",
+        "operationId":  "create",
+        "status":  500,
+        "responseSnippet":  ""
+    }
+]

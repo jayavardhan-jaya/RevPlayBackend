@@ -1,0 +1,39 @@
+package com.revplay.role5.repository;
+
+import com.revplay.role5.entity.AdminAuditLog;
+import com.revplay.role5.entity.AuditActionType;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
+import org.springframework.stereotype.Repository;
+
+import java.time.LocalDateTime;
+
+/**
+ * Repository for AdminAuditLog entity.
+ * Supports advanced filtering by action, user, entity type, and date range.
+ */
+@Repository
+public interface AdminAuditLogRepository extends JpaRepository<AdminAuditLog, Long> {
+
+    /**
+     * Filter-based paginated query for audit log search.
+     * All filters are optional (null = ignored).
+     */
+    @Query("SELECT a FROM AdminAuditLog a WHERE " +
+            "(:action IS NULL OR a.action = :action) AND " +
+            "(:performedBy IS NULL OR a.performedBy = :performedBy) AND " +
+            "(:entityType IS NULL OR a.entityType = :entityType) AND " +
+            "(:fromDate IS NULL OR a.timestamp >= :fromDate) AND " +
+            "(:toDate IS NULL OR a.timestamp <= :toDate) " +
+            "ORDER BY a.timestamp DESC")
+    Page<AdminAuditLog> findWithFilters(
+            @Param("action") AuditActionType action,
+            @Param("performedBy") Long performedBy,
+            @Param("entityType") String entityType,
+            @Param("fromDate") LocalDateTime fromDate,
+            @Param("toDate") LocalDateTime toDate,
+            Pageable pageable);
+}

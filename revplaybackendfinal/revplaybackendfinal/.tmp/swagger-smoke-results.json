@@ -1,0 +1,983 @@
+﻿[
+    {
+        "method":  "GET",
+        "path":  "/playlists/{playlistId}",
+        "url":  "http://localhost:8080/playlists/1",
+        "operationId":  "getPlaylist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/playlists/{playlistId}",
+        "url":  "http://localhost:8080/playlists/1",
+        "operationId":  "updatePlaylist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/playlists/{playlistId}",
+        "url":  "http://localhost:8080/playlists/1",
+        "operationId":  "deletePlaylist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/playlists/{playlistId}/songs/reorder",
+        "url":  "http://localhost:8080/playlists/1/songs/reorder",
+        "operationId":  "reorderSongs",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/songs/{songId}",
+        "url":  "http://localhost:8080/api/v1/songs/1",
+        "operationId":  "get",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/songs/{songId}",
+        "url":  "http://localhost:8080/api/v1/songs/1",
+        "operationId":  "update",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/songs/{songId}",
+        "url":  "http://localhost:8080/api/v1/songs/1",
+        "operationId":  "delete",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/songs/{songId}/genres",
+        "url":  "http://localhost:8080/api/v1/songs/1/genres",
+        "operationId":  "assign",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/songs/{songId}/genres",
+        "url":  "http://localhost:8080/api/v1/songs/1/genres",
+        "operationId":  "replace",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/songs/{songId}/audio",
+        "url":  "http://localhost:8080/api/v1/songs/1/audio",
+        "operationId":  "replaceAudio",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/queue/reorder",
+        "url":  "http://localhost:8080/api/v1/queue/reorder",
+        "operationId":  "reorderQueue",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/profile/{userId}",
+        "url":  "http://localhost:8080/api/v1/profile/1",
+        "operationId":  "getProfile",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/profile/{userId}",
+        "url":  "http://localhost:8080/api/v1/profile/1",
+        "operationId":  "updateProfile",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/{podcastId}",
+        "url":  "http://localhost:8080/api/v1/podcasts/1",
+        "operationId":  "get_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/{podcastId}",
+        "url":  "http://localhost:8080/api/v1/podcasts/1",
+        "operationId":  "update_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/podcasts/{podcastId}",
+        "url":  "http://localhost:8080/api/v1/podcasts/1",
+        "operationId":  "delete_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}",
+        "url":  "http://localhost:8080/api/v1/podcasts/1/episodes/1",
+        "operationId":  "get_2",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}",
+        "url":  "http://localhost:8080/api/v1/podcasts/1/episodes/1",
+        "operationId":  "update_2",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}",
+        "url":  "http://localhost:8080/api/v1/podcasts/1/episodes/1",
+        "operationId":  "delete_2",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes/{episodeId}/audio",
+        "url":  "http://localhost:8080/api/v1/podcasts/1/episodes/1/audio",
+        "operationId":  "replaceAudio_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/genres/{genreId}",
+        "url":  "http://localhost:8080/api/v1/genres/1",
+        "operationId":  "getById",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/genres/{genreId}",
+        "url":  "http://localhost:8080/api/v1/genres/1",
+        "operationId":  "update_3",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/genres/{genreId}",
+        "url":  "http://localhost:8080/api/v1/genres/1",
+        "operationId":  "delete_3",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}",
+        "url":  "http://localhost:8080/api/v1/artists/1",
+        "operationId":  "get_3",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/artists/{artistId}",
+        "url":  "http://localhost:8080/api/v1/artists/1",
+        "operationId":  "update_4",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/artists/{artistId}/social-links/{linkId}",
+        "url":  "http://localhost:8080/api/v1/artists/1/social-links/1",
+        "operationId":  "update_5",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/artists/{artistId}/social-links/{linkId}",
+        "url":  "http://localhost:8080/api/v1/artists/1/social-links/1",
+        "operationId":  "delete_4",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/albums/{albumId}",
+        "url":  "http://localhost:8080/api/v1/albums/1",
+        "operationId":  "get_4",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/albums/{albumId}",
+        "url":  "http://localhost:8080/api/v1/albums/1",
+        "operationId":  "update_6",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/albums/{albumId}",
+        "url":  "http://localhost:8080/api/v1/albums/1",
+        "operationId":  "delete_5",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PUT",
+        "path":  "/api/v1/albums/{albumId}/songs/{songId}",
+        "url":  "http://localhost:8080/api/v1/albums/1/songs/1",
+        "operationId":  "addSong",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/albums/{albumId}/songs/{songId}",
+        "url":  "http://localhost:8080/api/v1/albums/1/songs/1",
+        "operationId":  "removeSong_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/playlists",
+        "url":  "http://localhost:8080/playlists",
+        "operationId":  "createPlaylist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/playlists/{playlistId}/songs",
+        "url":  "http://localhost:8080/playlists/1/songs",
+        "operationId":  "addSong_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/playlists/{playlistId}/follow",
+        "url":  "http://localhost:8080/playlists/1/follow",
+        "operationId":  "followPlaylist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/likes",
+        "url":  "http://localhost:8080/likes",
+        "operationId":  "likeContent",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/audit-logs/internal",
+        "url":  "http://localhost:8080/audit-logs/internal",
+        "operationId":  "recordAuditLog",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/user-statistics/{userId}/refresh",
+        "url":  "http://localhost:8080/api/v1/user-statistics/1/refresh",
+        "operationId":  "refresh",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/songs",
+        "url":  "http://localhost:8080/api/v1/songs",
+        "operationId":  "create",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/queue",
+        "url":  "http://localhost:8080/api/v1/queue",
+        "operationId":  "addToQueue",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/podcasts",
+        "url":  "http://localhost:8080/api/v1/podcasts",
+        "operationId":  "create_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes",
+        "url":  "http://localhost:8080/api/v1/podcasts/1/episodes?pageable=0",
+        "operationId":  "list",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/podcasts/{podcastId}/episodes",
+        "url":  "http://localhost:8080/api/v1/podcasts/1/episodes",
+        "operationId":  "create_2",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcast-categories",
+        "url":  "http://localhost:8080/api/v1/podcast-categories",
+        "operationId":  "list_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/podcast-categories",
+        "url":  "http://localhost:8080/api/v1/podcast-categories",
+        "operationId":  "create_3",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/play-history/track",
+        "url":  "http://localhost:8080/api/v1/play-history/track",
+        "operationId":  "trackPlay",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/genres",
+        "url":  "http://localhost:8080/api/v1/genres",
+        "operationId":  "getAll",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/genres",
+        "url":  "http://localhost:8080/api/v1/genres",
+        "operationId":  "create_4",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/files/images",
+        "url":  "http://localhost:8080/api/v1/files/images",
+        "operationId":  "uploadImage",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/reset-password",
+        "url":  "http://localhost:8080/api/v1/auth/reset-password",
+        "operationId":  "resetPassword",
+        "status":  400,
+        "hasToken":  false,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"newPassword\",\"reason\":\"must not be blank\"},{\"field\":\"token\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:12:43.2496604\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/register",
+        "url":  "http://localhost:8080/api/v1/auth/register",
+        "operationId":  "register",
+        "status":  400,
+        "hasToken":  false,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"username\",\"reason\":\"must not be blank\"},{\"field\":\"fullName\",\"reason\":\"must not be blank\"},{\"field\":\"email\",\"reason\":\"must not be blan"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/refresh",
+        "url":  "http://localhost:8080/api/v1/auth/refresh",
+        "operationId":  "refresh_1",
+        "status":  400,
+        "hasToken":  false,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"refreshToken\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:12:43.279988\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/logout",
+        "url":  "http://localhost:8080/api/v1/auth/logout",
+        "operationId":  "logout",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/login",
+        "url":  "http://localhost:8080/api/v1/auth/login",
+        "operationId":  "login",
+        "status":  400,
+        "hasToken":  false,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"usernameOrEmail\",\"reason\":\"must not be blank\"},{\"field\":\"password\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:12:43.29"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/forgot-password",
+        "url":  "http://localhost:8080/api/v1/auth/forgot-password",
+        "operationId":  "forgotPassword",
+        "status":  400,
+        "hasToken":  false,
+        "responseSnippet":  "{\"success\":false,\"message\":\"Validation failed\",\"errors\":[{\"field\":\"email\",\"reason\":\"must not be blank\"}],\"timestamp\":\"2026-02-26T18:12:43.2996688\"}"
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/auth/change-password",
+        "url":  "http://localhost:8080/api/v1/auth/change-password",
+        "operationId":  "changePassword",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/artists",
+        "url":  "http://localhost:8080/api/v1/artists",
+        "operationId":  "create_5",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/social-links",
+        "url":  "http://localhost:8080/api/v1/artists/1/social-links",
+        "operationId":  "list_2",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/artists/{artistId}/social-links",
+        "url":  "http://localhost:8080/api/v1/artists/1/social-links",
+        "operationId":  "create_6",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "POST",
+        "path":  "/api/v1/albums",
+        "url":  "http://localhost:8080/api/v1/albums",
+        "operationId":  "create_7",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/songs/{songId}/visibility",
+        "url":  "http://localhost:8080/api/v1/songs/1/visibility",
+        "operationId":  "updateVisibility",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/artists/{artistId}/verify",
+        "url":  "http://localhost:8080/api/v1/artists/1/verify",
+        "operationId":  "verify",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/admin/users/{userId}/status",
+        "url":  "http://localhost:8080/api/v1/admin/users/1/status",
+        "operationId":  "updateStatus",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "PATCH",
+        "path":  "/api/v1/admin/users/{userId}/role",
+        "url":  "http://localhost:8080/api/v1/admin/users/1/role",
+        "operationId":  "updateRole",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/playlists/public",
+        "url":  "http://localhost:8080/playlists/public",
+        "operationId":  "getPublicPlaylists",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/likes/{userId}",
+        "url":  "http://localhost:8080/likes/1",
+        "operationId":  "getUserLikes",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/audit-logs",
+        "url":  "http://localhost:8080/audit-logs",
+        "operationId":  "queryAuditLogs",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/user-statistics/{userId}",
+        "url":  "http://localhost:8080/api/v1/user-statistics/1",
+        "operationId":  "getByUserId",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/search/playlists",
+        "url":  "http://localhost:8080/api/v1/search/playlists?keyword=test",
+        "operationId":  "searchPlaylists",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/search/playlists",
+        "url":  "http://localhost:8080/api/search/playlists?keyword=test",
+        "operationId":  "searchPlaylists_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/search",
+        "url":  "http://localhost:8080/api/search?q=test",
+        "operationId":  "search",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/search",
+        "url":  "http://localhost:8080/api/v1/search?q=test",
+        "operationId":  "search_1",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/recommendations/similar/{songId}",
+        "url":  "http://localhost:8080/api/v1/recommendations/similar/1",
+        "operationId":  "similarSongs",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/recommendations/for-you/{userId}",
+        "url":  "http://localhost:8080/api/v1/recommendations/for-you/1",
+        "operationId":  "forYou",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/recently-played/{userId}",
+        "url":  "http://localhost:8080/api/v1/recently-played/1",
+        "operationId":  "recentlyPlayed",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/queue/{userId}",
+        "url":  "http://localhost:8080/api/v1/queue/1",
+        "operationId":  "getQueue",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/queue/{userId}/previous",
+        "url":  "http://localhost:8080/api/v1/queue/1/previous?currentQueueId=0",
+        "operationId":  "previous",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/queue/{userId}/next",
+        "url":  "http://localhost:8080/api/v1/queue/1/next?currentQueueId=0",
+        "operationId":  "next",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/podcasts/recommended",
+        "url":  "http://localhost:8080/api/v1/podcasts/recommended?pageable=0",
+        "operationId":  "listRecommended",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/play-history/{userId}",
+        "url":  "http://localhost:8080/api/v1/play-history/1",
+        "operationId":  "getHistory",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/play-history/{userId}",
+        "url":  "http://localhost:8080/api/v1/play-history/1",
+        "operationId":  "clearHistory",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/files/songs/{fileName}",
+        "url":  "http://localhost:8080/api/v1/files/songs/1",
+        "operationId":  "getSong",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/files/podcasts/{fileName}",
+        "url":  "http://localhost:8080/api/v1/files/podcasts/1",
+        "operationId":  "getPodcast",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/files/images/{fileName}",
+        "url":  "http://localhost:8080/api/v1/files/images/1",
+        "operationId":  "getImage",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/discover/weekly/{userId}",
+        "url":  "http://localhost:8080/api/v1/discover/weekly/1",
+        "operationId":  "discoverWeekly",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/discover/feed/{userId}",
+        "url":  "http://localhost:8080/api/v1/discover/feed/1",
+        "operationId":  "homeFeed",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/browse/top-artists",
+        "url":  "http://localhost:8080/api/v1/browse/top-artists",
+        "operationId":  "topArtists",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/browse/popular-podcasts",
+        "url":  "http://localhost:8080/api/v1/browse/popular-podcasts",
+        "operationId":  "popularPodcasts",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/browse/new-releases",
+        "url":  "http://localhost:8080/api/v1/browse/new-releases",
+        "operationId":  "newReleases",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/browse/genres/{genreId}/songs",
+        "url":  "http://localhost:8080/api/v1/browse/genres/1/songs",
+        "operationId":  "songsByGenre",
+        "status":  200,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/summary",
+        "url":  "http://localhost:8080/api/v1/artists/1/summary",
+        "operationId":  "summary",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/songs",
+        "url":  "http://localhost:8080/api/v1/artists/1/songs?pageable=0",
+        "operationId":  "listByArtist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/podcasts",
+        "url":  "http://localhost:8080/api/v1/artists/1/podcasts?pageable=0",
+        "operationId":  "listByArtist_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/artists/{artistId}/albums",
+        "url":  "http://localhost:8080/api/v1/artists/1/albums?pageable=0",
+        "operationId":  "listByArtist_2",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/user-stats/{userId}",
+        "url":  "http://localhost:8080/api/v1/analytics/user-stats/1",
+        "operationId":  "userStats",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/trending",
+        "url":  "http://localhost:8080/api/v1/analytics/trending?type=SONG\u0026period=WEEK",
+        "operationId":  "trending",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/top-content",
+        "url":  "http://localhost:8080/api/v1/analytics/top-content?type=SONG",
+        "operationId":  "topContent",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/top-artists",
+        "url":  "http://localhost:8080/api/v1/analytics/top-artists",
+        "operationId":  "topArtists_1",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/dashboard-metrics",
+        "url":  "http://localhost:8080/api/v1/analytics/dashboard-metrics",
+        "operationId":  "dashboardMetrics",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/trends",
+        "url":  "http://localhost:8080/api/v1/analytics/artists/1/trends",
+        "operationId":  "trends",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/top-listeners",
+        "url":  "http://localhost:8080/api/v1/analytics/artists/1/top-listeners",
+        "operationId":  "topListeners",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/songs/{songId}/plays",
+        "url":  "http://localhost:8080/api/v1/analytics/artists/1/songs/1/plays",
+        "operationId":  "songPlayCount",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/songs/popularity",
+        "url":  "http://localhost:8080/api/v1/analytics/artists/1/songs/popularity",
+        "operationId":  "songPopularity",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/favorites/users",
+        "url":  "http://localhost:8080/api/v1/analytics/artists/1/favorites/users",
+        "operationId":  "favoritedUsers",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "GET",
+        "path":  "/api/v1/analytics/artists/{artistId}/dashboard",
+        "url":  "http://localhost:8080/api/v1/analytics/artists/1/dashboard",
+        "operationId":  "dashboard",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/playlists/{playlistId}/unfollow",
+        "url":  "http://localhost:8080/playlists/1/unfollow",
+        "operationId":  "unfollowPlaylist",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/playlists/{playlistId}/songs/{songId}",
+        "url":  "http://localhost:8080/playlists/1/songs/1",
+        "operationId":  "removeSong",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/likes/{likeId}",
+        "url":  "http://localhost:8080/likes/1",
+        "operationId":  "unlikeContent",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    },
+    {
+        "method":  "DELETE",
+        "path":  "/api/v1/queue/{queueId}",
+        "url":  "http://localhost:8080/api/v1/queue/1",
+        "operationId":  "removeFromQueue",
+        "status":  403,
+        "hasToken":  false,
+        "responseSnippet":  ""
+    }
+]

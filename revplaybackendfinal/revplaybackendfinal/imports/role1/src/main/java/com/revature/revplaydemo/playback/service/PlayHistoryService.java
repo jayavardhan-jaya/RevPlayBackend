@@ -1,0 +1,121 @@
+package com.revature.revplaydemo.playback.service;
+
+import com.revature.revplaydemo.playback.dto.response.PlayHistoryItemDto;
+import com.revature.revplaydemo.playback.dto.request.TrackPlayRequest;
+import com.revature.revplaydemo.playback.entity.PlayHistoryEntity;
+import com.revature.revplaydemo.playback.exception.PlaybackNotFoundException;
+import com.revature.revplaydemo.playback.exception.PlaybackValidationException;
+import com.revature.revplaydemo.playback.mapper.PlayHistoryMapper;
+import java.time.Instant;
+import java.util.List;
+import com.revature.revplaydemo.playback.repository.PlayHistoryRepository;
+import com.revature.revplaydemo.playback.util.PlaybackValidationUtil;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+@Service
+public class PlayHistoryService {
+
+    private static final Logger LOGGER = LoggerFactory.getLogger(PlayHistoryService.class);
+    private static final String USER_EXISTS_SQL = "SELECT COUNT(1) FROM users WHERE user_id = ?";
+    private final JdbcTemplate jdbcTemplate;
+    private final PlayHistoryRepository playHistoryRepository;
+    private final PlayHistoryMapper playHistoryMapper;
+
+    public PlayHistoryService(
+            JdbcTemplate jdbcTemplate,
+            PlayHistoryRepository playHistoryRepository,
+            PlayHistoryMapper playHistoryMapper
+    ) {
+        this.jdbcTemplate = jdbcTemplate;
+        this.playHistoryRepository = playHistoryRepository;
+        this.playHistoryMapper = playHistoryMapper;
+    }
+
+    @Transactional
+    @CacheEvict(
+            cacheNames = {
+                    "analytics.trending",
+                    "analytics.dashboard",
+                    "analytics.topArtists",
+                    "artist.dashboard",
+                    "artist.popularity"
+            },
+            allEntries = true
+    )
+    public void trackPlay(TrackPlayRequest request) {
+        LOGGER.info("Tracking play for userId={}, songId={}, episodeId={}",
+                request == null ? null : request.userId(),
+                request == null ? null : request.songId(),
+                request == null ? null : request.episodeId());
+        validate(request);
+        PlayHistoryEntity entity = new PlayHistoryEntity();
+        entity.setUserId(request.userId());
+        entity.setSongId(request.songId());
+        entity.setEpisodeId(request.episodeId());
+        Instant playedAt = request.playedAt() == null ? Instant.now() : request.playedAt();
+        entity.setPlayedAt(playedAt);
+        entity.setCompleted(request.completed() == null ? Boolean.FALSE : request.completed());
+        entity.setPlayDurationSeconds(request.playDurationSeconds() == null ? 0 : request.playDurationSeconds());
+        playHistoryRepository.save(entity);
+    }
+
+    @Transactional(readOnly = true)
+    public List<PlayHistoryItemDto> getHistory(Long userId) {
+        LOGGER.info("Fetching play history for userId={}", userId);
+        requireUser(userId);
+        return playHistoryRepository.findByUserIdOrderByPlayedAtDescPlayIdDesc(userId).stream()
+                .map(playHistoryMapper::toDto)
+                .toList();
+    }
+
+    @Transactional(readOnly = true)
+    public List<PlayHistoryItemDto> recentlyPlayed(Long userId) {
+        LOGGER.info("Fetching recently played content for userId={}", userId);
+        requireUser(userId);
+        return playHistoryRepository.findByUserIdOrderByPlayedAtDescPlayIdDesc(userId, PageRequest.of(0, 50)).stream()
+                .map(playHistoryMapper::toDto)
+                .toList();
+    }
+
+    @Transactional
+    @CacheEvict(
+            cacheNames = {
+                    "analytics.trending",
+                    "analytics.dashboard",
+                    "analytics.topArtists",
+                    "artist.dashboard",
+                    "artist.popularity"
+            },
+            allEntries = true
+    )
+    public long clearHistory(Long userId) {
+        LOGGER.info("Clearing play history for userId={}", userId);
+        requireUser(userId);
+        return playHistoryRepository.deleteByUserId(userId);
+    }
+
+    private void validate(TrackPlayRequest request) {
+        if (request == null || request.userId() == null) {
+            throw new PlaybackValidationException("userId is required");
+        }
+        requireUser(request.userId());
+        PlaybackValidationUtil.requireExactlyOneContentId(request.songId(), request.episodeId());
+    }
+
+    private void requireUser(Long userId) {
+        Long count = jdbcTemplate.queryForObject(USER_EXISTS_SQL, Long.class, userId);
+        if ((count == null ? 0L : count) == 0L) {
+            LOGGER.warn("User not found for userId={}", userId);
+            throw new PlaybackNotFoundException("User " + userId + " does not exist");
+        }
+    }
+
+}
+
+

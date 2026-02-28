@@ -1,0 +1,11 @@
+﻿{
+    "generatedAt":  "2026-02-26T18:23:32",
+    "baseUrl":  "http://localhost:8081",
+    "tokenAcquired":  false,
+    "totalOperations":  107,
+    "success2xx":  9,
+    "unauthorized401_403":  93,
+    "badRequest400":  5,
+    "notFound404":  0,
+    "serverOrTransport":  0
+}

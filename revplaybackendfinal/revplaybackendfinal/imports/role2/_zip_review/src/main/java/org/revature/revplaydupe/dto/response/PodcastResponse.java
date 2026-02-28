@@ -1,0 +1,18 @@
+package org.revature.revplaydupe.dto.response;
+
+import java.time.LocalDateTime;
+
+import lombok.Data;
+import org.revature.revplaydupe.enums.ContentVisibility;
+
+@Data
+public class PodcastResponse {
+    private Long podcastId;
+    private Long artistId;
+    private Long categoryId;
+    private String title;
+    private String description;
+    private String coverImageUrl;
+    private ContentVisibility visibility;
+    private LocalDateTime createdAt;
+}

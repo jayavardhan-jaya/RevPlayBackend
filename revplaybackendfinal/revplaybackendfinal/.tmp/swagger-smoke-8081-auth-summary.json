@@ -1,0 +1,9 @@
+﻿{
+    "generatedAt":  "2026-02-26T18:24:40",
+    "total":  107,
+    "success2xx":  18,
+    "bad400":  25,
+    "unauth":  43,
+    "notFound":  15,
+    "server":  6
+}

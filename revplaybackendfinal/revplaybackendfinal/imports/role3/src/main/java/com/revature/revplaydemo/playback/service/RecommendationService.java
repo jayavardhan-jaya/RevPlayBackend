@@ -1,0 +1,148 @@
+package com.revature.revplaydemo.playback.service;
+
+import com.revature.revplaydemo.playback.dto.response.ForYouRecommendationsDto;
+import com.revature.revplaydemo.playback.dto.response.SongRecommendationDto;
+import com.revature.revplaydemo.playback.exception.PlaybackValidationException;
+import com.revature.revplaydemo.playback.util.PlaybackValidationUtil;
+import java.util.List;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+@Service
+public class RecommendationService {
+
+    private static final String SIMILAR_SONGS_SQL = """
+            SELECT
+              s2.song_id,
+              s2.title,
+              a.artist_id,
+              a.display_name AS artist_name,
+              (COUNT(DISTINCT sg2.genre_id) * 100 + COUNT(DISTINCT ph.play_id)) AS score
+            FROM songs s1
+            JOIN song_genres sg1 ON sg1.song_id = s1.song_id
+            JOIN song_genres sg2 ON sg2.genre_id = sg1.genre_id
+            JOIN songs s2 ON s2.song_id = sg2.song_id AND s2.song_id <> s1.song_id
+            JOIN artists a ON a.artist_id = s2.artist_id
+            LEFT JOIN play_history ph ON ph.song_id = s2.song_id
+            WHERE s1.song_id = ?
+            GROUP BY s2.song_id, s2.title, a.artist_id, a.display_name
+            ORDER BY score DESC, s2.song_id ASC
+            LIMIT ?
+            """;
+    private static final String YOU_MIGHT_LIKE_SQL = """
+            SELECT
+              s.song_id,
+              s.title,
+              a.artist_id,
+              a.display_name AS artist_name,
+              (COUNT(DISTINCT ph_all.play_id) * 10 + COUNT(DISTINCT sg.genre_id)) AS score
+            FROM songs s
+            JOIN artists a ON a.artist_id = s.artist_id
+            JOIN song_genres sg ON sg.song_id = s.song_id
+            LEFT JOIN play_history ph_all ON ph_all.song_id = s.song_id
+            WHERE sg.genre_id IN (
+              SELECT sg2.genre_id
+              FROM play_history ph2
+              JOIN song_genres sg2 ON sg2.song_id = ph2.song_id
+              WHERE ph2.user_id = ?
+              GROUP BY sg2.genre_id
+              ORDER BY COUNT(*) DESC
+              LIMIT 5
+            )
+            AND s.song_id NOT IN (
+              SELECT DISTINCT ph3.song_id FROM play_history ph3 WHERE ph3.user_id = ? AND ph3.song_id IS NOT NULL
+            )
+            GROUP BY s.song_id, s.title, a.artist_id, a.display_name
+            ORDER BY score DESC, s.song_id ASC
+            LIMIT ?
+            """;
+    private static final String POPULAR_WITH_SIMILAR_USERS_SQL = """
+            SELECT
+              s.song_id,
+              s.title,
+              a.artist_id,
+              a.display_name AS artist_name,
+              COUNT(ph_candidate.play_id) AS score
+            FROM play_history ph_candidate
+            JOIN songs s ON s.song_id = ph_candidate.song_id
+            JOIN artists a ON a.artist_id = s.artist_id
+            WHERE ph_candidate.user_id IN (
+              SELECT ph_other.user_id
+              FROM play_history ph_self
+              JOIN play_history ph_other ON ph_self.song_id = ph_other.song_id
+              WHERE ph_self.user_id = ? AND ph_other.user_id <> ?
+              GROUP BY ph_other.user_id
+              ORDER BY COUNT(*) DESC
+              LIMIT 20
+            )
+            AND ph_candidate.song_id NOT IN (
+              SELECT DISTINCT ph_seen.song_id FROM play_history ph_seen WHERE ph_seen.user_id = ? AND ph_seen.song_id IS NOT NULL
+            )
+            GROUP BY s.song_id, s.title, a.artist_id, a.display_name
+            ORDER BY score DESC, s.song_id ASC
+            LIMIT ?
+            """;
+
+    private final JdbcTemplate jdbcTemplate;
+
+    public RecommendationService(JdbcTemplate jdbcTemplate) {
+        this.jdbcTemplate = jdbcTemplate;
+    }
+
+    @Transactional(readOnly = true)
+    public List<SongRecommendationDto> similarSongs(Long songId, int limit) {
+        if (songId == null) {
+            throw new PlaybackValidationException("songId is required");
+        }
+        PlaybackValidationUtil.requireLimitInRange(limit, 1, 100);
+        return jdbcTemplate.query(SIMILAR_SONGS_SQL, (rs, rowNum) -> new SongRecommendationDto(
+                rs.getLong("song_id"),
+                rs.getString("title"),
+                rs.getLong("artist_id"),
+                rs.getString("artist_name"),
+                rs.getLong("score")
+        ), songId, limit);
+    }
+
+    @Transactional(readOnly = true)
+    public ForYouRecommendationsDto forUser(Long userId, int limit) {
+        if (userId == null) {
+            throw new PlaybackValidationException("userId is required");
+        }
+        PlaybackValidationUtil.requireLimitInRange(limit, 1, 100);
+
+        List<SongRecommendationDto> youMightLike = jdbcTemplate.query(
+                YOU_MIGHT_LIKE_SQL,
+                (rs, rowNum) -> new SongRecommendationDto(
+                        rs.getLong("song_id"),
+                        rs.getString("title"),
+                        rs.getLong("artist_id"),
+                        rs.getString("artist_name"),
+                        rs.getLong("score")
+                ),
+                userId,
+                userId,
+                limit
+        );
+
+        List<SongRecommendationDto> popularWithSimilarUsers = jdbcTemplate.query(
+                POPULAR_WITH_SIMILAR_USERS_SQL,
+                (rs, rowNum) -> new SongRecommendationDto(
+                        rs.getLong("song_id"),
+                        rs.getString("title"),
+                        rs.getLong("artist_id"),
+                        rs.getString("artist_name"),
+                        rs.getLong("score")
+                ),
+                userId,
+                userId,
+                userId,
+                limit
+        );
+
+        return new ForYouRecommendationsDto(userId, youMightLike, popularWithSimilarUsers);
+    }
+}
+
+

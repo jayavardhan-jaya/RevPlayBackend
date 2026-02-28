@@ -1,0 +1,11 @@
+package com.revature.revplaydemo.playback.exception;
+
+public abstract class PlaybackException extends RuntimeException {
+
+    protected PlaybackException(String message) {
+        super(message);
+    }
+}
+
+
+
